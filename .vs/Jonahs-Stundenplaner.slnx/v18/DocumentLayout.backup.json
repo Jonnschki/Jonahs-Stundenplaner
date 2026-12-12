@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D9A09C-920D-BC49-D678-74DA7CB704DB}|Jonahs-Stundenplaner\\Jonahs-Stundenplaner.csproj|c:\\users\\jonah\\onedrive\\dokumente\\github\\jonahs-stundenplaner\\jonahs-stundenplaner\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4D9A09C-920D-BC49-D678-74DA7CB704DB}|Jonahs-Stundenplaner\\Jonahs-Stundenplaner.csproj|solutionrelative:jonahs-stundenplaner\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D9A09C-920D-BC49-D678-74DA7CB704DB}|Jonahs-Stundenplaner\\Jonahs-Stundenplaner.csproj|C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\jonahs-stundenplaner\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B4D9A09C-920D-BC49-D678-74DA7CB704DB}|Jonahs-Stundenplaner\\Jonahs-Stundenplaner.csproj|solutionrelative:jonahs-stundenplaner\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D9A09C-920D-BC49-D678-74DA7CB704DB}|Jonahs-Stundenplaner\\Jonahs-Stundenplaner.csproj|c:\\users\\jonah\\onedrive\\dokumente\\github\\jonahs-stundenplaner\\jonahs-stundenplaner\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4D9A09C-920D-BC49-D678-74DA7CB704DB}|Jonahs-Stundenplaner\\Jonahs-Stundenplaner.csproj|solutionrelative:jonahs-stundenplaner\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D9A09C-920D-BC49-D678-74DA7CB704DB}|Jonahs-Stundenplaner\\Jonahs-Stundenplaner.csproj|c:\\users\\jonah\\onedrive\\dokumente\\github\\jonahs-stundenplaner\\jonahs-stundenplaner\\sql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4D9A09C-920D-BC49-D678-74DA7CB704DB}|Jonahs-Stundenplaner\\Jonahs-Stundenplaner.csproj|solutionrelative:jonahs-stundenplaner\\sql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4D9A09C-920D-BC49-D678-74DA7CB704DB}|Jonahs-Stundenplaner\\Jonahs-Stundenplaner.csproj|c:\\users\\jonah\\onedrive\\dokumente\\github\\jonahs-stundenplaner\\jonahs-stundenplaner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4D9A09C-920D-BC49-D678-74DA7CB704DB}|Jonahs-Stundenplaner\\Jonahs-Stundenplaner.csproj|solutionrelative:jonahs-stundenplaner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\Jonahs-Stundenplaner\\Program.cs",
+              "RelativeDocumentMoniker": "Jonahs-Stundenplaner\\Program.cs",
+              "ToolTip": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\Jonahs-Stundenplaner\\Program.cs",
+              "RelativeToolTip": "Jonahs-Stundenplaner\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:57:08.327Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sql.cs",
+              "DocumentMoniker": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\Jonahs-Stundenplaner\\Sql.cs",
+              "RelativeDocumentMoniker": "Jonahs-Stundenplaner\\Sql.cs",
+              "ToolTip": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\Jonahs-Stundenplaner\\Sql.cs",
+              "RelativeToolTip": "Jonahs-Stundenplaner\\Sql.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:33:36.008Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\Jonahs-Stundenplaner\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "Jonahs-Stundenplaner\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\Jonahs-Stundenplaner\\MainForm.Designer.cs",
+              "RelativeToolTip": "Jonahs-Stundenplaner\\MainForm.Designer.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:17:42.504Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\Jonahs-Stundenplaner\\MainForm.cs",
+              "RelativeDocumentMoniker": "Jonahs-Stundenplaner\\MainForm.cs",
+              "ToolTip": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\Jonahs-Stundenplaner\\MainForm.cs",
+              "RelativeToolTip": "Jonahs-Stundenplaner\\MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T12:35:40.138Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs [Entwurf]",
+              "DocumentMoniker": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\Jonahs-Stundenplaner\\MainForm.cs",
+              "RelativeDocumentMoniker": "Jonahs-Stundenplaner\\MainForm.cs",
+              "ToolTip": "C:\\Users\\jonah\\OneDrive\\Dokumente\\GitHub\\Jonahs-Stundenplaner\\Jonahs-Stundenplaner\\MainForm.cs [Entwurf]",
+              "RelativeToolTip": "Jonahs-Stundenplaner\\MainForm.cs [Entwurf]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T12:35:12.179Z",
+              "EditorCaption": " [Entwurf]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

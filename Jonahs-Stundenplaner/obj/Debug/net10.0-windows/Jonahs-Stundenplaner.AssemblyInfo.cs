@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jonahs-Stundenplaner")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09d992f999f9b7bd447d93a23772814f9983339e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jonahs-Stundenplaner")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jonahs-Stundenplaner")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

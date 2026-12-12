@@ -12,8 +12,8 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\IIÖ\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\IIÖ\\.nuget\\packages",
+      "C:\\Users\\jonah\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\jonah\\.nuget\\packages",
       "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
     ],
     "configProperties": {

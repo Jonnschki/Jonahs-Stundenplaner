@@ -1,6 +1,6 @@
-﻿namespace Jonahs_Stundenplaner
+﻿namespace Stundenplan_Generator
 {
-    partial class Form1
+    partial class MainForm
     {
         /// <summary>
         ///  Required designer variable.
@@ -28,12 +28,32 @@
         /// </summary>
         private void InitializeComponent()
         {
-            components = new System.ComponentModel.Container();
+            btn_checkConn = new Button();
+            SuspendLayout();
+            // 
+            // btn_checkConn
+            // 
+            btn_checkConn.Location = new Point(194, 145);
+            btn_checkConn.Name = "btn_checkConn";
+            btn_checkConn.Size = new Size(230, 50);
+            btn_checkConn.TabIndex = 0;
+            btn_checkConn.Text = "Connection prüfen";
+            btn_checkConn.UseVisualStyleBackColor = true;
+            btn_checkConn.Click += btn_checkConn_Click;
+            // 
+            // MainForm
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Text = "Form1";
+            Controls.Add(btn_checkConn);
+            Name = "MainForm";
+            Text = "Stundenplan Generator";
+            ResumeLayout(false);
         }
 
         #endregion
+
+        private Button btn_checkConn;
     }
 }
